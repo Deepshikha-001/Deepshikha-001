@@ -2,7 +2,7 @@
 
 Hi, I'm Deepshikha 👋
 
-I am a second-year Computer Science Engineering student passionate about front-end development, UI/UX design, and creating seamless user experiences.
+I am a third-year Computer Science Engineering student passionate about front-end development, UI/UX design, and creating seamless user experiences.
 
 I am looking to strengthen my skills in Java, Python, Data Structures, Web Development, and Database Management Systems. I am also interested in working on real-time projects related to software development, APIs, and application development to gain hands-on experience.
 
